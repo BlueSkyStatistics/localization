@@ -24,10 +24,9 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.14'
-          cache: 'pip'
 
       - name: Install dependencies
         run: |
