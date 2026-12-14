@@ -6326,14 +6326,14 @@
     "stressStrengthReliabilityNonNormalPro": {
         "dialog": "Stress-Strength Reliability (Non-normal)",
         "menu": "SIX SIGMA",
-        "outcome": "Estimates reliability R = P(Strength > Stress) when strength and stress each follow their own distribution (Normal, Lognormal, Weibull, Gamma, Exponential, Logistic, or Log-logistic), by numerical integration, with optional stress bounds and Monte Carlo validation.",
+        "outcome": "Estimates reliability R = P(Strength > Stress) when strength and stress each follow their own distribution (Normal, Lognormal, Weibull, Gamma, Exponential, Logistic, or Log-logistic), by numerical integration, with optional stress bounds, Monte Carlo validation, a 95% lower bound on R when a side is fitted from data, and a histogram of each data column with its fitted curve.",
         "typicalQuestion": "What fraction of parts will not fail when strength and stress are not normally distributed?",
         "dataType": "Distribution parameters entered directly, or numeric strength and stress variables from the dataset",
         "predictorType": "N/A - reliability calculation",
         "numberOfGroups": "2 (strength and stress)",
         "pairedIndependent": "Independent",
         "mainAssumptions": "Strength and stress are independent; the chosen distributions and parameters fit the data",
-        "resultMeaning": "Reliability R and failure probability 1 - R, plus the closed-form result when both are Normal and an optional Monte Carlo check."
+        "resultMeaning": "Reliability R and failure probability 1 - R, plus the closed-form result when both are Normal, an optional Monte Carlo check, a 95% lower bound on R (delta method for Normal+Normal, optional parametric bootstrap otherwise) with a small-sample warning when n < 30, and fitted-distribution histograms for data columns."
     },
     "mixtureDistributionFitPro": {
         "dialog": "Mixture / Truncated Distribution Fit",
@@ -6370,5 +6370,17 @@
         "pairedIndependent": "N/A",
         "mainAssumptions": "Independent observations; the chosen distribution is a plausible candidate",
         "resultMeaning": "A probability plot per variable or group with fitted line and confidence bands, plus optional parameter and goodness-of-fit statistics."
+    },
+    "launchGraphBuilderPro": {
+        "dialog": "Launch Interactive Graph Builder into a new browser",
+        "menu": "GRAPHICS",
+        "outcome": "Launches the interactive, browser-based Graph Builder to iteratively build scatter, line, box, histogram, bar, dot, pie, interval and I-MR plots from the datasets currently open in the data grid.",
+        "typicalQuestion": "How do I interactively build and explore different charts for my open datasets in a browser?",
+        "dataType": "Any (snapshot of all datasets currently open in the data grid)",
+        "predictorType": "N/A - interactive visualization tool",
+        "numberOfGroups": "N/A",
+        "pairedIndependent": "N/A",
+        "mainAssumptions": "None (descriptive visualization tool); only one Graph Builder can run at a time and it must be relaunched to see later data changes",
+        "resultMeaning": "Opens the Graph Builder in a new browser window, by default as a separate subprocess so the main app stays usable."
     }
 }
