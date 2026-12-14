@@ -26,9 +26,12 @@
       "restart": "R'yi yeniden başlat",
       "rerun": "Yeniden çalıştır",
       "freeze": "Tablo başlıklarını dondur",
-      "toc": "İçindekiler tablosunu göster"
+      "toc": "İçindekiler tablosunu göster",
+      "addToChat": "Sohbet bağlamına ekle",
+      "addDatasetColumnsToChat": "Veri kümesi sütunlarını sohbet bağlamına ekle",
+      "addDataframeToChat": "Veri çerçevesini sohbet bağlamına ekle",
+      "addAllOutputToChat": "Tüm çıktıyı sohbet bağlamına ekle"
     },
-      
     "code": {
       "hide": "Kodu gizle",
       "undo": "Geri al",
@@ -61,7 +64,10 @@
     "save": "Kaydet",
     "saveAs": "Farklı kaydet",
     "clear": "Dosyayı temizle veya kapat",
-    "toggle": "R editörünü aç/kapat"
+    "toggle": "R editörünü aç/kapat",
+    "add": "Yeni R kodu",
+    "previous": "Öncekini bul",
+    "more": "Daha fazla"
   },
   "dataGrid": {
     "add": "Yeni bir veri kümesi oluştur",
@@ -71,7 +77,26 @@
     "findSettings": "Arama ayarları",
     "findSettingsTitle": "Arama Ayarları",
     "findSettingsEmpty": "Henüz kullanılabilir arama ayarı yok.",
-    "findSettingsCloseBtn": "Kapat"
+    "findSettingsCloseBtn": "Kapat",
+    "find": "Veride bul",
+    "findReplace": "Bul ve değiştir",
+    "findNext": "Sonraki eşleşme",
+    "findPrev": "Önceki eşleşme",
+    "findClose": "Kapat",
+    "findColumnsScope": "Aranacak sütunlar",
+    "findColumnsAll": "Tüm Sütunlar",
+    "findColumnsAllShort": "Tümü",
+    "findToggleReplace": "Değiştirmeyi Değiştir",
+    "replaceOne": "Değiştir",
+    "replaceAll": "Tümünü Değiştir",
+    "findSettingsMaxMatchesLabel": "Bulunacak maksimum eşleşme sayısı",
+    "findSettingsFindModeLabel": "Bul",
+    "findSettingsFindModeWhole": "Tüm hücre içeriğini eşleştir (varsayılan)",
+    "findSettingsFindModePartial": "Hücre içeriğinin bir kısmını eşleştir",
+    "findSettingsFindModeHint": "Değiştirme şu şekilde işler: kısmi eşleşme yalnızca eşleşen metni değiştirir; tüm hücre eşleşmesi tüm hücreyi değiştirir.",
+    "findSettingsMatchCase": "Büyük/küçük harf eşleştir",
+    "pasteWarning": "Yapıştırmak üzere olduğunuz verinin büyük boyutu nedeniyle verileri geri alamayacaksınız. Devam etmek istiyor musunuz?",
+    "pasteWarningCheckbox": "Bu uyarıyı bir daha gösterme."
   },
   "REditrOutputContext": {
     "execute": "Çalıştır",
@@ -84,7 +109,8 @@
     "paste": "Yapıştır",
     "comment": "Yorum",
     "uncomment": "Yorumdan çıkar",
-    "selectAll": "Hepsini seç"
+    "selectAll": "Hepsini seç",
+    "previous": "Öncekini bul"
   },
   "CntxInsDrowAbv": "Veri Satırını Üstte Ekle",
   "CntxinsDrowBelow": "Veri Satırını Aşağıda Ekle",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "İlk satırı başlık olarak kullan, boşlukları kaldırma",
   "CntxCopy": "Kopyala",
   "CntxPaste": "Yapıştır",
-  "CntxDeleteCells" : "Hücreleri temizle",
+  "CntxDeleteCells": "Hücreleri temizle",
   "RenOutputTitle": "Çıktı Sekmesi Başlığını Değiştir",
   "RenOutputOldname": "Mevcut Başlık",
   "RenOutputNewname": "Yeni Başlık",
@@ -126,7 +152,6 @@
   "overwritedataset": "Veri kümesi {{dataset_name}} zaten grid'de açık. Üzerine yazmak istiyor musunuz?",
   "duplicatecolumnTitle": "Yinelenen sütun adı",
   "duplicatecolumnMessage": "Sütun adı {{changedvalue}} zaten {{dataset_name}} veri kümesinde mevcut. Lütfen farklı bir sütun adı kullanın.",
-
   "errorPrefix": "Hata:",
   "nameKind_variable": "Değişken",
   "nameKind_dataset": "Veri kümesi",

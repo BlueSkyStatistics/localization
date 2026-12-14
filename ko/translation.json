@@ -26,9 +26,12 @@
       "restart": "R 재시작",
       "rerun": "다시 실행",
       "freeze": "테이블 헤더 고정",
-      "toc": "목차 표시"
+      "toc": "목차 표시",
+      "addToChat": "채팅 컨텍스트에 추가",
+      "addDatasetColumnsToChat": "채팅 컨텍스트에 데이터셋 열 추가",
+      "addDataframeToChat": "채팅 컨텍스트에 데이터프레임 추가",
+      "addAllOutputToChat": "채팅 컨텍스트에 모든 출력 추가"
     },
-     
     "code": {
       "hide": "코드 숨기기",
       "undo": "실행 취소",
@@ -61,7 +64,10 @@
     "save": "저장",
     "saveAs": "다른 이름으로 저장",
     "clear": "파일 지우기 또는 닫기",
-    "toggle": "R 편집기 전환"
+    "toggle": "R 편집기 전환",
+    "add": "새 R 코드",
+    "previous": "이전 찾기",
+    "more": "더보기"
   },
   "dataGrid": {
     "add": "새 데이터셋 만들기",
@@ -71,7 +77,26 @@
     "findSettings": "검색 설정",
     "findSettingsTitle": "검색 설정",
     "findSettingsEmpty": "사용 가능한 검색 설정이 아직 없습니다.",
-    "findSettingsCloseBtn": "닫기"
+    "findSettingsCloseBtn": "닫기",
+    "find": "데이터에서 찾기",
+    "findReplace": "찾기 및 바꾸기",
+    "findNext": "다음 일치",
+    "findPrev": "이전 일치",
+    "findClose": "닫기",
+    "findColumnsScope": "검색할 열",
+    "findColumnsAll": "모든 열",
+    "findColumnsAllShort": "모두",
+    "findToggleReplace": "바꾸기 전환",
+    "replaceOne": "바꾸기",
+    "replaceAll": "모두 바꾸기",
+    "findSettingsMaxMatchesLabel": "찾을 최대 일치 수",
+    "findSettingsFindModeLabel": "찾기",
+    "findSettingsFindModeWhole": "셀 내용 전체 일치 (기본값)",
+    "findSettingsFindModePartial": "셀 내용 일부 일치",
+    "findSettingsFindModeHint": "바꾸기는 다음과 같습니다: 부분 일치는 일치하는 텍스트만 바꾸고, 전체 셀 일치는 전체 셀을 바꿉니다.",
+    "findSettingsMatchCase": "대소문자 구분",
+    "pasteWarning": "붙여넣으려는 데이터의 크기가 커서 되돌릴 수 없습니다. 계속하시겠습니까?",
+    "pasteWarningCheckbox": "이 경고를 다시 표시하지 않음."
   },
   "REditrOutputContext": {
     "execute": "실행",
@@ -84,7 +109,8 @@
     "paste": "붙여넣기",
     "comment": "주석",
     "uncomment": "주석 해제",
-    "selectAll": "모두 선택"
+    "selectAll": "모두 선택",
+    "previous": "이전 찾기"
   },
   "CntxInsDrowAbv": "위에 데이터 행 삽입",
   "CntxinsDrowBelow": "아래에 데이터 행 삽입",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "첫 번째 행을 헤더로 사용, 공백 제거 안",
   "CntxCopy": "복사",
   "CntxPaste": "붙여넣기",
-  "CntxDeleteCells" : "셀 지우기",
+  "CntxDeleteCells": "셀 지우기",
   "RenOutputTitle": "출력 탭 제목 변경",
   "RenOutputOldname": "현재 제목",
   "RenOutputNewname": "새 제목",
@@ -126,7 +152,6 @@
   "overwritedataset": "데이터셋 {{dataset_name}}이(가) 그리드에서 이미 열려 있습니다. 덮어쓰시겠습니까?",
   "duplicatecolumnTitle": "중복 열 이름",
   "duplicatecolumnMessage": "열 이름 {{changedvalue}}가 데이터셋 {{dataset_name}}에 이미 존재합니다. 다른 열 이름을 사용하십시오.",
-
   "errorPrefix": "오류:",
   "nameKind_variable": "변수",
   "nameKind_dataset": "데이터셋",
