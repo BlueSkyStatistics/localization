@@ -26,9 +26,12 @@
       "restart": "Reiniciar R",
       "rerun": "Reexecutar",
       "freeze": "Congelar cabeçalhos da tabela",
-      "toc": "Mostrar tabela de conteúdos"
+      "toc": "Mostrar tabela de conteúdos",
+      "addToChat": "Adicionar ao contexto do chat",
+      "addDatasetColumnsToChat": "Adicionar colunas do conjunto de dados ao contexto do chat",
+      "addDataframeToChat": "Adicionar dataframe ao contexto do chat",
+      "addAllOutputToChat": "Adicionar toda a saída ao contexto do chat"
     },
-     
     "code": {
       "hide": "Ocultar código",
       "undo": "Desfazer",
@@ -61,7 +64,10 @@
     "save": "Salvar",
     "saveAs": "Salvar como",
     "clear": "Limpar ou fechar arquivo",
-    "toggle": "Alternar editor R"
+    "toggle": "Alternar editor R",
+    "add": "Novo código R",
+    "previous": "Encontrar anterior",
+    "more": "Mais"
   },
   "dataGrid": {
     "add": "Criar um novo conjunto de dados",
@@ -71,7 +77,26 @@
     "findSettings": "Configurações de pesquisa",
     "findSettingsTitle": "Configurações de pesquisa",
     "findSettingsEmpty": "Ainda não há configurações de pesquisa disponíveis.",
-    "findSettingsCloseBtn": "Fechar"
+    "findSettingsCloseBtn": "Fechar",
+    "find": "Encontrar nos dados",
+    "findReplace": "Encontrar e substituir",
+    "findNext": "Próxima correspondência",
+    "findPrev": "Correspondência anterior",
+    "findClose": "Fechar",
+    "findColumnsScope": "Colunas para pesquisar",
+    "findColumnsAll": "Todas as Colunas",
+    "findColumnsAllShort": "Todas",
+    "findToggleReplace": "Alternar Substituir",
+    "replaceOne": "Substituir",
+    "replaceAll": "Substituir Tudo",
+    "findSettingsMaxMatchesLabel": "Número máximo de correspondências a encontrar",
+    "findSettingsFindModeLabel": "Encontrar",
+    "findSettingsFindModeWhole": "Correspondência do conteúdo inteiro da célula (padrão)",
+    "findSettingsFindModePartial": "Correspondência de parte do conteúdo da célula",
+    "findSettingsFindModeHint": "A substituição segue isto: a correspondência parcial substitui apenas o texto correspondente; a correspondência de célula inteira substitui a célula inteira.",
+    "findSettingsMatchCase": "Diferenciar maiúsculas de minúsculas",
+    "pasteWarning": "Você não poderá desfazer os dados que está prestes a colar devido ao grande tamanho dos dados. Você deseja continuar?",
+    "pasteWarningCheckbox": "Não mostrar este aviso novamente."
   },
   "REditrOutputContext": {
     "execute": "Executar",
@@ -84,7 +109,8 @@
     "paste": "Colar",
     "comment": "Comentar",
     "uncomment": "Descomentar",
-    "selectAll": "Selecionar tudo"
+    "selectAll": "Selecionar tudo",
+    "previous": "Encontrar anterior"
   },
   "CntxInsDrowAbv": "Inserir linha de dados acima",
   "CntxinsDrowBelow": "Inserir linha de dados abaixo",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "Usar a primeira linha como cabeçalho, não remover espaços",
   "CntxCopy": "Copiar",
   "CntxPaste": "Colar",
-  "CntxDeleteCells" : "Limpar células",
+  "CntxDeleteCells": "Limpar células",
   "RenOutputTitle": "Alterar título da aba de saída",
   "RenOutputOldname": "Título atual",
   "RenOutputNewname": "Novo título",
@@ -126,7 +152,6 @@
   "overwritedataset": "O conjunto de dados {{dataset_name}} já está aberto na grade. Você deseja sobrescrevê-lo?",
   "duplicatecolumnTitle": "Nome de coluna duplicado",
   "duplicatecolumnMessage": "O nome da coluna {{changedvalue}} já existe no conjunto de dados {{dataset_name}}. Por favor, use um nome de coluna diferente.",
-
   "errorPrefix": "Erro:",
   "nameKind_variable": "Variável",
   "nameKind_dataset": "Conjunto de dados",

@@ -26,9 +26,12 @@
       "restart": "Repornire R",
       "rerun": "Reexecutare",
       "freeze": "Îngheață anteturile tabelului",
-      "toc": "Arată cuprinsul"
+      "toc": "Arată cuprinsul",
+      "addToChat": "Adaugă la contextul chatului",
+      "addDatasetColumnsToChat": "Adaugă coloanele setului de date la contextul chatului",
+      "addDataframeToChat": "Adaugă dataframe la contextul chatului",
+      "addAllOutputToChat": "Adaugă toate rezultatele la contextul chatului"
     },
-     
     "code": {
       "hide": "Ascunde codul",
       "undo": "Anulează",
@@ -61,7 +64,10 @@
     "save": "Salvează",
     "saveAs": "Salvează ca",
     "clear": "Șterge sau închide fișierul",
-    "toggle": "Comută editorul R"
+    "toggle": "Comută editorul R",
+    "add": "Cod R nou",
+    "previous": "Găsește anterior",
+    "more": "Mai mult"
   },
   "dataGrid": {
     "add": "Creează un nou set de date",
@@ -71,7 +77,26 @@
     "findSettings": "Setări de căutare",
     "findSettingsTitle": "Setări de căutare",
     "findSettingsEmpty": "Nu există încă setări de căutare disponibile.",
-    "findSettingsCloseBtn": "Închide"
+    "findSettingsCloseBtn": "Închide",
+    "find": "Găsește în date",
+    "findReplace": "Găsește și înlocuiește",
+    "findNext": "Următoarea potrivire",
+    "findPrev": "Potrivirea anterioară",
+    "findClose": "Închide",
+    "findColumnsScope": "Coloane de căutat",
+    "findColumnsAll": "Toate coloanele",
+    "findColumnsAllShort": "Toate",
+    "findToggleReplace": "Comută înlocuirea",
+    "replaceOne": "Înlocuiește",
+    "replaceAll": "Înlocuiește tot",
+    "findSettingsMaxMatchesLabel": "Numărul maxim de potriviri de găsit",
+    "findSettingsFindModeLabel": "Găsește",
+    "findSettingsFindModeWhole": "Potrivire a întregului conținut al celulei (implicit)",
+    "findSettingsFindModePartial": "Potrivire a unei părți din conținutul celulei",
+    "findSettingsFindModeHint": "Înlocuirea urmează acest principiu: potrivirea parțială înlocuiește doar textul potrivit; potrivirea întregii celule înlocuiește întreaga celulă.",
+    "findSettingsMatchCase": "Potrivire cu majuscule/minuscule",
+    "pasteWarning": "Nu vei putea anula datele pe care urmează să le lipești din cauza dimensiunii mari a datelor. Vrei să continui?",
+    "pasteWarningCheckbox": "Nu mai arăta această avertizare din nou."
   },
   "REditrOutputContext": {
     "execute": "Execută",
@@ -84,7 +109,8 @@
     "paste": "Lipește",
     "comment": "Comentariu",
     "uncomment": "Anulează comentariul",
-    "selectAll": "Selectează tot"
+    "selectAll": "Selectează tot",
+    "previous": "Găsește anterior"
   },
   "CntxInsDrowAbv": "Inserează rând de date deasupra",
   "CntxinsDrowBelow": "Inserează rând de date dedesubt",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "Folosește primul rând ca antet, nu elimina spațiile",
   "CntxCopy": "Copiază",
   "CntxPaste": "Lipește",
-  "CntxDeleteCells" : "Șterge celulele",
+  "CntxDeleteCells": "Șterge celulele",
   "RenOutputTitle": "Schimbă titlul tab-ului de ieșire",
   "RenOutputOldname": "Titlu curent",
   "RenOutputNewname": "Titlu nou",
@@ -126,7 +152,6 @@
   "overwritedataset": "Setul de date {{dataset_name}} este deja deschis în grilă. Vrei să-l suprascrii?",
   "duplicatecolumnTitle": "Nume de coloană duplicat",
   "duplicatecolumnMessage": "Numele coloanei {{changedvalue}} există deja în setul de date {{dataset_name}}. Te rugăm să folosești un nume de coloană diferit.",
-
   "errorPrefix": "Eroare:",
   "nameKind_variable": "Variabilă",
   "nameKind_dataset": "Set de date",

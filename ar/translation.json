@@ -26,7 +26,11 @@
       "restart": "إعادة تشغيل R",
       "rerun": "إعادة التشغيل",
       "freeze": "تجميد رؤوس الجدول",
-      "toc": "عرض جدول المحتويات"
+      "toc": "عرض جدول المحتويات",
+      "addToChat": "إضافة إلى سياق الدردشة",
+      "addDatasetColumnsToChat": "إضافة أعمدة مجموعة البيانات إلى سياق الدردشة",
+      "addDataframeToChat": "إضافة إطار البيانات إلى سياق الدردشة",
+      "addAllOutputToChat": "إضافة كل المخرجات إلى سياق الدردشة"
     },
     "code": {
       "hide": "إخفاء الكود",
@@ -60,7 +64,10 @@
     "save": "حفظ",
     "saveAs": "حفظ باسم",
     "clear": "مسح أو إغلاق الملف",
-    "toggle": "تبديل محرر R"
+    "toggle": "تبديل محرر R",
+    "add": "كود R جديد",
+    "previous": "البحث عن السابق",
+    "more": "المزيد"
   },
   "dataGrid": {
     "add": "إنشاء مجموعة بيانات جديدة",
@@ -70,7 +77,26 @@
     "findSettings": "إعدادات البحث",
     "findSettingsTitle": "إعدادات البحث",
     "findSettingsEmpty": "لا تتوفر إعدادات بحث بعد.",
-    "findSettingsCloseBtn": "إغلاق"
+    "findSettingsCloseBtn": "إغلاق",
+    "find": "البحث في البيانات",
+    "findReplace": "البحث والاستبدال",
+    "findNext": "المطابقة التالية",
+    "findPrev": "المطابقة السابقة",
+    "findClose": "إغلاق",
+    "findColumnsScope": "الأعمدة للبحث",
+    "findColumnsAll": "جميع الأعمدة",
+    "findColumnsAllShort": "الجميع",
+    "findToggleReplace": "تبديل الاستبدال",
+    "replaceOne": "استبدال",
+    "replaceAll": "استبدال الكل",
+    "findSettingsMaxMatchesLabel": "الحد الأقصى لعدد المطابقات للبحث",
+    "findSettingsFindModeLabel": "البحث",
+    "findSettingsFindModeWhole": "مطابقة محتويات الخلية بالكامل (افتراضي)",
+    "findSettingsFindModePartial": "مطابقة جزء من محتويات الخلية",
+    "findSettingsFindModeHint": "الاستبدال يتبع هذا: المطابقة الجزئية تستبدل فقط النص المطابق؛ المطابقة الكاملة للخلية تستبدل الخلية بالكامل.",
+    "findSettingsMatchCase": "مطابقة الحالة",
+    "pasteWarning": "لن تتمكن من التراجع عن البيانات التي على وشك لصقها بسبب الحجم الكبير للبيانات. هل تريد المتابعة؟",
+    "pasteWarningCheckbox": "لا تعرض هذه التحذير مرة أخرى."
   },
   "REditrOutputContext": {
     "execute": "تنفيذ",
@@ -83,7 +109,8 @@
     "paste": "لصق",
     "comment": "تعليق",
     "uncomment": "إلغاء تعليق",
-    "selectAll": "تحديد الكل"
+    "selectAll": "تحديد الكل",
+    "previous": "البحث عن السابق"
   },
   "CntxInsDrowAbv": "إدراج صف بيانات أعلاه",
   "CntxinsDrowBelow": "إدراج صف بيانات أدناه",
@@ -110,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "جعل الصف الأول رأسًا، دون اقتطاع المسافات",
   "CntxCopy": "نسخ",
   "CntxPaste": "لصق",
-  "CntxDeleteCells" : "مسح الخلايا",
+  "CntxDeleteCells": "مسح الخلايا",
   "RenOutputTitle": "تغيير عنوان علامة تبويب المخرجات",
   "RenOutputOldname": "العنوان الحالي",
   "RenOutputNewname": "عنوان جديد",
@@ -125,7 +152,6 @@
   "overwritedataset": "مجموعة البيانات {{dataset_name}} مفتوحة بالفعل في الشبكة. هل تريد الكتابة فوقها؟",
   "duplicatecolumnTitle": "اسم العمود المكرر",
   "duplicatecolumnMessage": "اسم العمود {{changedvalue}} موجود بالفعل في مجموعة البيانات {{dataset_name}}. يرجى استخدام اسم عمود مختلف.",
-
   "errorPrefix": "خطأ:",
   "nameKind_variable": "متغير",
   "nameKind_dataset": "مجموعة البيانات",
