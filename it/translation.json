@@ -26,9 +26,12 @@
       "restart": "Riavvia R",
       "rerun": "Esegui di nuovo",
       "freeze": "Blocca intestazioni della tabella",
-      "toc": "Mostra tabella dei contenuti"
+      "toc": "Mostra tabella dei contenuti",
+      "addToChat": "Aggiungi al contesto della chat",
+      "addDatasetColumnsToChat": "Aggiungi colonne del dataset al contesto della chat",
+      "addDataframeToChat": "Aggiungi dataframe al contesto della chat",
+      "addAllOutputToChat": "Aggiungi tutto l'output al contesto della chat"
     },
-  
     "code": {
       "hide": "Nascondi codice",
       "undo": "Annulla",
@@ -61,7 +64,10 @@
     "save": "Salva",
     "saveAs": "Salva come",
     "clear": "Pulisci o chiudi file",
-    "toggle": "Attiva/disattiva editor R"
+    "toggle": "Attiva/disattiva editor R",
+    "add": "Nuovo codice R",
+    "previous": "Trova precedente",
+    "more": "Di più"
   },
   "dataGrid": {
     "add": "Crea un nuovo dataset",
@@ -71,7 +77,26 @@
     "findSettings": "Impostazioni di ricerca",
     "findSettingsTitle": "Impostazioni di ricerca",
     "findSettingsEmpty": "Non sono ancora disponibili impostazioni di ricerca.",
-    "findSettingsCloseBtn": "Chiudi"
+    "findSettingsCloseBtn": "Chiudi",
+    "find": "Trova nei dati",
+    "findReplace": "Trova e sostituisci",
+    "findNext": "Prossima corrispondenza",
+    "findPrev": "Corrispondenza precedente",
+    "findClose": "Chiudi",
+    "findColumnsScope": "Colonne da cercare",
+    "findColumnsAll": "Tutte le colonne",
+    "findColumnsAllShort": "Tutte",
+    "findToggleReplace": "Attiva/disattiva sostituzione",
+    "replaceOne": "Sostituisci",
+    "replaceAll": "Sostituisci tutto",
+    "findSettingsMaxMatchesLabel": "Numero massimo di corrispondenze da trovare",
+    "findSettingsFindModeLabel": "Trova",
+    "findSettingsFindModeWhole": "Corrispondenza dell'intero contenuto della cella (predefinito)",
+    "findSettingsFindModePartial": "Corrispondenza di parte del contenuto della cella",
+    "findSettingsFindModeHint": "La sostituzione segue questo: la corrispondenza parziale sostituisce solo il testo corrispondente; la corrispondenza dell'intera cella sostituisce l'intera cella.",
+    "findSettingsMatchCase": "Corrispondenza maiuscole/minuscole",
+    "pasteWarning": "Non sarai in grado di annullare i dati che stai per incollare a causa delle grandi dimensioni dei dati. Vuoi continuare?",
+    "pasteWarningCheckbox": "Non mostrare più questo avviso."
   },
   "REditrOutputContext": {
     "execute": "Esegui",
@@ -84,7 +109,8 @@
     "paste": "Incolla",
     "comment": "Commenta",
     "uncomment": "Annulla commento",
-    "selectAll": "Seleziona tutto"
+    "selectAll": "Seleziona tutto",
+    "previous": "Trova precedente"
   },
   "CntxInsDrowAbv": "Inserisci riga dati sopra",
   "CntxinsDrowBelow": "Inserisci riga dati sotto",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "Usa la prima riga come intestazione, non rimuovere gli spazi",
   "CntxCopy": "Copia",
   "CntxPaste": "Incolla",
-  "CntxDeleteCells" : "Cancella celle",
+  "CntxDeleteCells": "Cancella celle",
   "RenOutputTitle": "Cambia titolo scheda output",
   "RenOutputOldname": "Titolo attuale",
   "RenOutputNewname": "Nuovo titolo",
@@ -126,7 +152,6 @@
   "overwritedataset": "Il dataset {{dataset_name}} è già aperto nella griglia. Vuoi sovrascriverlo?",
   "duplicatecolumnTitle": "Nome colonna duplicato",
   "duplicatecolumnMessage": "Il nome della colonna {{changedvalue}} esiste già nel dataset {{dataset_name}}. Si prega di utilizzare un nome di colonna diverso.",
-
   "errorPrefix": "Errore:",
   "nameKind_variable": "Variabile",
   "nameKind_dataset": "Dataset",
@@ -137,5 +162,6 @@
   "rname_dotArgs": "'{{name}}' è riservato da R (le forme di argomento '...' / '..1'). Scegli un nome diverso.",
   "invalidVariableNameTitle": "Nome di variabile non valido",
   "datasetNameAlreadyOpen": "Un dataset con questo nome è già aperto. Inserisci un nome diverso.",
-  "variableNameAlreadyExists": "Una variabile con questo nome esiste già in questo dataset. Inserisci un nome diverso."
+  "variableNameAlreadyExists": "Una variabile con questo nome esiste già in questo dataset. Inserisci un nome diverso.",
+  "chatDataframeAttachmentInitialMessage": "Scrivimi un codice R di esempio che utilizza l'analisi multivariata per gestire i valori mancanti"
 }
