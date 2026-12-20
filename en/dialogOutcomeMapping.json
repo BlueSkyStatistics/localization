@@ -122,7 +122,7 @@
     "ANOVAOneWayTwoWay": {
         "dialog": "ANOVA, 1 and 2 way",
         "menu": "ANALYSIS",
-        "outcome": "Parametric test of one or two categorical factors, including main effects and interactions.",
+        "outcome": "Parametric test of one or two categorical factors, including main effects and interactions, with optional post-hoc pairwise comparisons of means (e.g. Tukey).",
         "typicalQuestion": "Which parametric test checks whether factors affect the numeric outcome, and whether they interact?",
         "dataType": "Numeric",
         "predictorType": "1–2 categorical factors",
@@ -158,7 +158,7 @@
     "ANOVANWay": {
         "dialog": "ANOVA, N way",
         "menu": "ANALYSIS",
-        "outcome": "Parametric test of three or more categorical factors, including main effects and interactions.",
+        "outcome": "Parametric test of three or more categorical factors, including main effects and interactions, with optional post-hoc pairwise comparisons of means (e.g. Tukey).",
         "typicalQuestion": "Which parametric test checks whether several factors affect the numeric outcome, and whether they interact?",
         "dataType": "Numeric",
         "predictorType": "3+ categorical factors",
@@ -230,7 +230,7 @@
     "chiSquaredTest": {
         "dialog": "Chi-squared Test",
         "menu": "ANALYSIS",
-        "outcome": "One of BlueSky's non-parametric tests; tests categorical independence or goodness-of-fit.",
+        "outcome": "One of BlueSky's non-parametric tests; chi-square test of categorical independence or goodness-of-fit.",
         "typicalQuestion": "Which non-parametric test checks categorical independence, or whether counts match expectations?",
         "dataType": "Categorical/counts",
         "predictorType": "Categorical",
@@ -278,7 +278,7 @@
     "crossTabMultiWay": {
         "dialog": "Crosstab",
         "menu": "ANALYSIS",
-        "outcome": "Assess association between categorical variables and compare observed/expected frequencies and proportions.",
+        "outcome": "Assess association between categorical variables in a contingency table (cross tabulation), comparing observed/expected frequencies and proportions, with optional chi-square, Fisher's exact, and McNemar tests.",
         "typicalQuestion": "Are two categorical variables associated?",
         "dataType": "Categorical",
         "predictorType": "Categorical",
@@ -422,7 +422,7 @@
     "KaplanMeierEstimationCompareGroups": {
         "dialog": "Kaplan-Meier Estimation, Compare Groups",
         "menu": "ANALYSIS",
-        "outcome": "Estimate and compare survival curves across groups.",
+        "outcome": "Survival analysis: estimate and compare Kaplan-Meier survival curves across groups.",
         "typicalQuestion": "Does time-to-event differ between groups?",
         "dataType": "Time-to-event",
         "predictorType": "Categorical group",
@@ -434,7 +434,7 @@
     "KaplanMeierEstimationOneGroup": {
         "dialog": "Kaplan-Meier Estimation, One Group",
         "menu": "ANALYSIS",
-        "outcome": "Estimate the survival function for one group.",
+        "outcome": "Survival analysis: estimate the survival function (Kaplan-Meier survival curve) for one group.",
         "typicalQuestion": "What is the probability of remaining event-free over time?",
         "dataType": "Time-to-event",
         "predictorType": "N/A",
@@ -746,8 +746,8 @@
     "ttestIndependentSamples": {
         "dialog": "t-test, Independent Samples",
         "menu": "ANALYSIS",
-        "outcome": "Parametric test comparing means of two independent groups.",
-        "typicalQuestion": "Which parametric test checks whether two independent groups have different means?",
+        "outcome": "Parametric test (Student's or Welch's t-test) to compare the means of two independent groups.",
+        "typicalQuestion": "Which parametric test compares two group means, i.e. whether two independent groups have different means?",
         "dataType": "Numeric",
         "predictorType": "Binary categorical group",
         "numberOfGroups": "2",
@@ -758,7 +758,7 @@
     "ttestIndependentSamplesLegacy": {
         "dialog": "t-test, Independent Samples",
         "menu": "ANALYSIS",
-        "outcome": "Parametric test comparing means of two independent groups.",
+        "outcome": "Parametric test (Student's or Welch's t-test) to compare the means of two independent groups.",
         "typicalQuestion": "Which parametric test checks whether two independent groups have different means?",
         "dataType": "Numeric",
         "predictorType": "Binary categorical group",
@@ -830,7 +830,7 @@
     "wilcoxonMannWhitney": {
         "dialog": "Wilcoxon Test, independent samples",
         "menu": "ANALYSIS",
-        "outcome": "One of BlueSky's non-parametric tests; compares two independent groups using ranks.",
+        "outcome": "One of BlueSky's non-parametric tests; compares two independent groups using ranks (the Wilcoxon rank-sum test, also known as the Mann-Whitney U test).",
         "typicalQuestion": "Which non-parametric test compares two independent groups without a normality assumption?",
         "dataType": "Ordinal/numeric",
         "predictorType": "Binary group",
@@ -4154,7 +4154,7 @@
     "glzm": {
         "dialog": "Generalized Linear Model",
         "menu": "MODEL FITTING",
-        "outcome": "Fits a generalized linear model (e.g. logistic, Poisson, Gamma) with a chosen family/link, dependent variable, and formula, with optional offset and weights.",
+        "outcome": "Fits a generalized linear model (e.g. logistic regression, Poisson regression for counts, Gamma regression) with a chosen family/link, dependent variable, and formula, with optional offset and weights.",
         "typicalQuestion": "How do I fit a generalized linear model (logistic, Poisson, etc.) with a custom formula?",
         "dataType": "Dependent variable (type depends on chosen family), predictors via formula, optional offset/weights",
         "predictorType": "Dependent, predictors, optional offset/weights",
@@ -4647,7 +4647,7 @@
         "dialog": "Subset Dataset",
         "menu": "DATASETS",
         "outcome": "Creates a new dataset containing only the selected variables (and optionally rows) from the original.",
-        "typicalQuestion": "How do I create a smaller dataset with just the variables I need?",
+        "typicalQuestion": "How do I create a smaller dataset with just the variables I need, or filter rows to those meeting a condition?",
         "dataType": "Any (variables to keep)",
         "predictorType": "N/A - subsetting utility",
         "numberOfGroups": "N/A",
@@ -5102,7 +5102,7 @@
     "Scoring": {
         "dialog": "Score A Dataset Using A Model",
         "menu": "MODEL EVALUATION",
-        "outcome": "Applies an already-fitted model to a dataset to generate predicted values/scores for each observation.",
+        "outcome": "Applies an already-fitted model to a dataset to generate predicted values/scores for each observation and, for a categorical outcome, optionally a confusion matrix of predicted vs. actual classes.",
         "typicalQuestion": "How do I use my fitted model to generate predictions/scores for a dataset?",
         "dataType": "N/A - operates on an already-fitted model and a target dataset",
         "predictorType": "N/A",
