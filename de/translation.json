@@ -26,7 +26,11 @@
       "restart": "R neu starten",
       "rerun": "Erneut ausführen",
       "freeze": "Tabellenüberschriften einfrieren",
-      "toc": "Inhaltsverzeichnis anzeigen"
+      "toc": "Inhaltsverzeichnis anzeigen",
+      "addToChat": "Zum Chat-Kontext hinzufügen",
+      "addDatasetColumnsToChat": "Datensatzspalten zum Chat-Kontext hinzufügen",
+      "addDataframeToChat": "Dataframe zum Chat-Kontext hinzufügen",
+      "addAllOutputToChat": "Alle Ausgaben zum Chat-Kontext hinzufügen"
     },
     "code": {
       "hide": "Code ausblenden",
@@ -60,7 +64,10 @@
     "save": "Speichern",
     "saveAs": "Speichern unter",
     "clear": "Datei löschen oder schließen",
-    "toggle": "R-Editor umschalten"
+    "toggle": "R-Editor umschalten",
+    "add": "Neuer R-Code",
+    "previous": "Vorherige finden",
+    "more": "Mehr"
   },
   "dataGrid": {
     "add": "Neuen Datensatz erstellen",
@@ -70,7 +77,26 @@
     "findSettings": "Sucheinstellungen",
     "findSettingsTitle": "Sucheinstellungen",
     "findSettingsEmpty": "Es sind noch keine Sucheinstellungen verfügbar.",
-    "findSettingsCloseBtn": "Schließen"
+    "findSettingsCloseBtn": "Schließen",
+    "find": "In Daten suchen",
+    "findReplace": "Suchen und Ersetzen",
+    "findNext": "Nächste Übereinstimmung",
+    "findPrev": "Vorherige Übereinstimmung",
+    "findClose": "Schließen",
+    "findColumnsScope": "Spalten zum Suchen",
+    "findColumnsAll": "Alle Spalten",
+    "findColumnsAllShort": "Alle",
+    "findToggleReplace": "Ersetzen umschalten",
+    "replaceOne": "Ersetzen",
+    "replaceAll": "Alle ersetzen",
+    "findSettingsMaxMatchesLabel": "Maximale Anzahl der zu findenden Übereinstimmungen",
+    "findSettingsFindModeLabel": "Suchen",
+    "findSettingsFindModeWhole": "Den gesamten Zellinhalt übereinstimmen (Standard)",
+    "findSettingsFindModePartial": "Teil des Zellinhalts übereinstimmen",
+    "findSettingsFindModeHint": "Ersetzen folgt diesem: Teilübereinstimmung ersetzt nur den übereinstimmenden Text; Übereinstimmung der gesamten Zelle ersetzt die gesamte Zelle.",
+    "findSettingsMatchCase": "Groß-/Kleinschreibung beachten",
+    "pasteWarning": "Sie können die Daten, die Sie einfügen möchten, aufgrund der großen Datenmenge nicht rückgängig machen. Möchten Sie fortfahren?",
+    "pasteWarningCheckbox": "Diese Warnung nicht erneut anzeigen."
   },
   "REditrOutputContext": {
     "execute": "Ausführen",
@@ -83,7 +109,8 @@
     "paste": "Einfügen",
     "comment": "Kommentar",
     "uncomment": "Kommentar aufheben",
-    "selectAll": "Alles auswählen"
+    "selectAll": "Alles auswählen",
+    "previous": "Vorherige finden"
   },
   "CntxInsDrowAbv": "Datenzeile darüber einfügen",
   "CntxinsDrowBelow": "Datenzeile darunter einfügen",
@@ -110,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "Erste Zeile als Kopfzeile verwenden, Leerzeichen nicht entfernen",
   "CntxCopy": "Kopieren",
   "CntxPaste": "Einfügen",
-  "CntxDeleteCells" : "Zellen löschen",
+  "CntxDeleteCells": "Zellen löschen",
   "RenOutputTitle": "Titel des Ausgaberegisters ändern",
   "RenOutputOldname": "Aktueller Titel",
   "RenOutputNewname": "Neuer Titel",
@@ -125,7 +152,6 @@
   "overwritedataset": "Datensatz {{dataset_name}} ist bereits im Raster geöffnet. Möchten Sie ihn überschreiben?",
   "duplicatecolumnTitle": "Doppelter Spaltenname",
   "duplicatecolumnMessage": "Der Spaltenname {{changedvalue}} existiert bereits im Datensatz {{dataset_name}}. Bitte verwenden Sie einen anderen Spaltennamen.",
-
   "errorPrefix": "Fehler:",
   "nameKind_variable": "Variable",
   "nameKind_dataset": "Datensatz",

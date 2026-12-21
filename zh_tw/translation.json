@@ -26,9 +26,12 @@
       "restart": "重啟 R",
       "rerun": "重新運行",
       "freeze": "凍結表格標題",
-      "toc": "顯示目錄"
+      "toc": "顯示目錄",
+      "addToChat": "添加到聊天上下文",
+      "addDatasetColumnsToChat": "將數據集列添加到聊天上下文",
+      "addDataframeToChat": "將數據框添加到聊天上下文",
+      "addAllOutputToChat": "將所有輸出添加到聊天上下文"
     },
-      
     "code": {
       "hide": "隱藏代碼",
       "undo": "撤銷",
@@ -61,7 +64,10 @@
     "save": "保存",
     "saveAs": "另存為",
     "clear": "清除或關閉文件",
-    "toggle": "切換 R 編輯器"
+    "toggle": "切換 R 編輯器",
+    "add": "新的 R 代碼",
+    "previous": "查找上一个",
+    "more": "更多"
   },
   "dataGrid": {
     "add": "創建新數據集",
@@ -71,7 +77,26 @@
     "findSettings": "搜尋設定",
     "findSettingsTitle": "搜尋設定",
     "findSettingsEmpty": "目前尚無可用的搜尋設定。",
-    "findSettingsCloseBtn": "關閉"
+    "findSettingsCloseBtn": "關閉",
+    "find": "在數據中查找",
+    "findReplace": "查找並替換",
+    "findNext": "下一個匹配",
+    "findPrev": "上一個匹配",
+    "findClose": "關閉",
+    "findColumnsScope": "要搜索的列",
+    "findColumnsAll": "所有列",
+    "findColumnsAllShort": "全部",
+    "findToggleReplace": "切換替換",
+    "replaceOne": "替換",
+    "replaceAll": "全部替換",
+    "findSettingsMaxMatchesLabel": "要查找的最大匹配數",
+    "findSettingsFindModeLabel": "查找",
+    "findSettingsFindModeWhole": "匹配整個單元格內容（默認）",
+    "findSettingsFindModePartial": "匹配單元格內容的一部分",
+    "findSettingsFindModeHint": "替換遵循此規則：部分匹配僅替換匹配的文本；整個單元格匹配則替換整個單元格。",
+    "findSettingsMatchCase": "區分大小寫",
+    "pasteWarning": "由於數據大小過大，您將無法撤消即將粘貼的數據。您想繼續嗎？",
+    "pasteWarningCheckbox": "不再顯示此警告。"
   },
   "REditrOutputContext": {
     "execute": "執行",
@@ -84,7 +109,8 @@
     "paste": "粘貼",
     "comment": "註解",
     "uncomment": "取消註解",
-    "selectAll": "全選"
+    "selectAll": "全選",
+    "previous": "查找上一个"
   },
   "CntxInsDrowAbv": "在上方插入數據行",
   "CntxinsDrowBelow": "在下方插入數據行",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "將第一行作為表頭，不去除空格",
   "CntxCopy": "複製",
   "CntxPaste": "粘貼",
-  "CntxDeleteCells" : "清除儲存格",
+  "CntxDeleteCells": "清除儲存格",
   "RenOutputTitle": "更改輸出標籤標題",
   "RenOutputOldname": "當前標題",
   "RenOutputNewname": "新標題",
@@ -126,7 +152,6 @@
   "overwritedataset": "數據集 {{dataset_name}} 已經在網格中打開。您想要覆蓋它嗎？",
   "duplicatecolumnTitle": "重複的列名",
   "duplicatecolumnMessage": "列名 {{changedvalue}} 已經存在於數據集 {{dataset_name}} 中。請使用不同的列名。",
-
   "errorPrefix": "錯誤：",
   "nameKind_variable": "變數",
   "nameKind_dataset": "資料集",
