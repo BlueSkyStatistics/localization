@@ -26,9 +26,12 @@
       "restart": "Rを再起動",
       "rerun": "再実行",
       "freeze": "テーブルヘッダーを固定",
-      "toc": "目次を表示"
+      "toc": "目次を表示",
+      "addToChat": "チャットコンテキストに追加",
+      "addDatasetColumnsToChat": "データセットの列をチャットコンテキストに追加",
+      "addDataframeToChat": "データフレームをチャットコンテキストに追加",
+      "addAllOutputToChat": "すべての出力をチャットコンテキストに追加"
     },
-    
     "code": {
       "hide": "コードを隠す",
       "undo": "元に戻す",
@@ -61,7 +64,10 @@
     "save": "保存",
     "saveAs": "名前を付けて保存",
     "clear": "ファイルをクリアまたは閉じる",
-    "toggle": "Rエディタを切り替え"
+    "toggle": "Rエディタを切り替え",
+    "add": "新しいRコード",
+    "previous": "前を探す",
+    "more": "もっと"
   },
   "dataGrid": {
     "add": "新しいデータセットを作成",
@@ -71,7 +77,26 @@
     "findSettings": "検索設定",
     "findSettingsTitle": "検索設定",
     "findSettingsEmpty": "利用可能な検索設定はまだありません。",
-    "findSettingsCloseBtn": "閉じる"
+    "findSettingsCloseBtn": "閉じる",
+    "find": "データ内を探す",
+    "findReplace": "探して置き換える",
+    "findNext": "次の一致",
+    "findPrev": "前の一致",
+    "findClose": "閉じる",
+    "findColumnsScope": "検索する列",
+    "findColumnsAll": "すべての列",
+    "findColumnsAllShort": "すべて",
+    "findToggleReplace": "置き換えを切り替える",
+    "replaceOne": "置き換える",
+    "replaceAll": "すべて置き換える",
+    "findSettingsMaxMatchesLabel": "見つける最大一致数",
+    "findSettingsFindModeLabel": "探す",
+    "findSettingsFindModeWhole": "セルの内容全体と一致（デフォルト）",
+    "findSettingsFindModePartial": "セルの内容の一部と一致",
+    "findSettingsFindModeHint": "置き換えは次のようになります：部分一致は一致したテキストのみを置き換え、全セル一致はセル全体を置き換えます。",
+    "findSettingsMatchCase": "大文字と小文字を区別",
+    "pasteWarning": "データのサイズが大きいため、ペーストしようとしているデータを元に戻すことはできません。続行しますか？",
+    "pasteWarningCheckbox": "この警告を再度表示しない。"
   },
   "REditrOutputContext": {
     "execute": "実行",
@@ -84,7 +109,8 @@
     "paste": "貼り付け",
     "comment": "コメント",
     "uncomment": "コメント解除",
-    "selectAll": "すべて選択"
+    "selectAll": "すべて選択",
+    "previous": "前を探す"
   },
   "CntxInsDrowAbv": "上にデータ行を挿入",
   "CntxinsDrowBelow": "下にデータ行を挿入",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "先頭行をヘッダーにする、空白をトリミングしない",
   "CntxCopy": "コピー",
   "CntxPaste": "貼り付け",
-  "CntxDeleteCells" : "セルをクリア",
+  "CntxDeleteCells": "セルをクリア",
   "RenOutputTitle": "出力タブのタイトルを変更",
   "RenOutputOldname": "現在のタイトル",
   "RenOutputNewname": "新しいタイトル",
@@ -126,7 +152,6 @@
   "overwritedataset": "データセット{{dataset_name}}はすでにグリッドで開いています。上書きしますか？",
   "duplicatecolumnTitle": "重複した列名",
   "duplicatecolumnMessage": "列名{{changedvalue}}はデータセット{{dataset_name}}にすでに存在します。別の列名を使用してください。",
-
   "errorPrefix": "エラー:",
   "nameKind_variable": "変数",
   "nameKind_dataset": "データセット",

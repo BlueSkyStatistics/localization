@@ -26,5 +26,7 @@
   "exportFileLockedMsg1": "Le fichier suivant est verrouillé",
   "exportFileLockedMsg2": " (peut-être ouvert dans une autre application)",
   "exportFileLockedMsg3": " Veuillez fermer le fichier et réessayer. OU fournissez un autre nom pour le fichier exporté.",
-  "invalidOutputFilenameMsg":"Le nom du fichier de sortie ne peut pas contenir d'espaces ni d'autres caractères spéciaux. Veuillez entrer un nom de fichier de sortie valide contenant uniquement des caractères alphanumériques."
+  "invalidOutputFilenameMsg": "Le nom du fichier de sortie ne peut pas contenir d'espaces ni d'autres caractères spéciaux. Veuillez entrer un nom de fichier de sortie valide contenant uniquement des caractères alphanumériques.",
+  "exportFolderNotWritableMsg": "Impossible d'écrire dans le dossier de documents d'exportation. Veuillez vérifier que vous avez la permission d'écrire dans ce dossier (et qu'il n'est pas en lecture seule), ou choisissez un autre dossier.",
+  "exportFailedMsg": "L'exportation a échoué. Veuillez vérifier le dossier d'exportation et réessayer."
 }

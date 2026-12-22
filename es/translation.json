@@ -26,9 +26,12 @@
       "restart": "Reiniciar R",
       "rerun": "Volver a ejecutar",
       "freeze": "Congelar encabezados de tabla",
-      "toc": "Mostrar tabla de contenido"
+      "toc": "Mostrar tabla de contenido",
+      "addToChat": "Agregar al contexto del chat",
+      "addDatasetColumnsToChat": "Agregar columnas del conjunto de datos al contexto del chat",
+      "addDataframeToChat": "Agregar dataframe al contexto del chat",
+      "addAllOutputToChat": "Agregar toda la salida al contexto del chat"
     },
-      
     "code": {
       "hide": "Ocultar código",
       "undo": "Deshacer",
@@ -61,7 +64,10 @@
     "save": "Guardar",
     "saveAs": "Guardar como",
     "clear": "Limpiar o cerrar archivo",
-    "toggle": "Alternar editor R"
+    "toggle": "Alternar editor R",
+    "add": "Nuevo código R",
+    "previous": "Encontrar anterior",
+    "more": "Más"
   },
   "dataGrid": {
     "add": "Crear un nuevo conjunto de datos",
@@ -71,7 +77,26 @@
     "findSettings": "Configuración de búsqueda",
     "findSettingsTitle": "Configuración de búsqueda",
     "findSettingsEmpty": "Aún no hay opciones de búsqueda disponibles.",
-    "findSettingsCloseBtn": "Cerrar"
+    "findSettingsCloseBtn": "Cerrar",
+    "find": "Buscar en los datos",
+    "findReplace": "Buscar y reemplazar",
+    "findNext": "Siguiente coincidencia",
+    "findPrev": "Coincidencia anterior",
+    "findClose": "Cerrar",
+    "findColumnsScope": "Columnas para buscar",
+    "findColumnsAll": "Todas las columnas",
+    "findColumnsAllShort": "Todas",
+    "findToggleReplace": "Alternar reemplazo",
+    "replaceOne": "Reemplazar",
+    "replaceAll": "Reemplazar todo",
+    "findSettingsMaxMatchesLabel": "Número máximo de coincidencias a encontrar",
+    "findSettingsFindModeLabel": "Buscar",
+    "findSettingsFindModeWhole": "Coincidir con el contenido completo de la celda (predeterminado)",
+    "findSettingsFindModePartial": "Coincidir con parte del contenido de la celda",
+    "findSettingsFindModeHint": "El reemplazo sigue esto: coincidencia parcial reemplaza solo el texto coincidente; coincidencia de celda completa reemplaza toda la celda.",
+    "findSettingsMatchCase": "Coincidir mayúsculas y minúsculas",
+    "pasteWarning": "No podrás deshacer los datos que estás a punto de pegar debido al gran tamaño de los datos. ¿Quieres continuar?",
+    "pasteWarningCheckbox": "No mostrar esta advertencia nuevamente."
   },
   "REditrOutputContext": {
     "execute": "Ejecutar",
@@ -84,7 +109,8 @@
     "paste": "Pegar",
     "comment": "Comentar",
     "uncomment": "Descomentar",
-    "selectAll": "Seleccionar todo"
+    "selectAll": "Seleccionar todo",
+    "previous": "Encontrar anterior"
   },
   "CntxInsDrowAbv": "Insertar fila de datos arriba",
   "CntxinsDrowBelow": "Insertar fila de datos abajo",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "Usar la primera fila como encabezado, no eliminar espacios",
   "CntxCopy": "Copiar",
   "CntxPaste": "Pegar",
-  "CntxDeleteCells" : "Borrar celdas",
+  "CntxDeleteCells": "Borrar celdas",
   "RenOutputTitle": "Cambiar título de la pestaña de salida",
   "RenOutputOldname": "Título actual",
   "RenOutputNewname": "Nuevo título",
@@ -126,7 +152,6 @@
   "overwritedataset": "El conjunto de datos {{dataset_name}} ya está abierto en la cuadrícula. ¿Quieres sobrescribirlo?",
   "duplicatecolumnTitle": "Nombre de columna duplicado",
   "duplicatecolumnMessage": "El nombre de columna {{changedvalue}} ya existe en el conjunto de datos {{dataset_name}}. Por favor, usa un nombre de columna diferente.",
-
   "errorPrefix": "Error:",
   "nameKind_variable": "Variable",
   "nameKind_dataset": "Conjunto de datos",
