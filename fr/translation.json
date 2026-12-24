@@ -26,9 +26,12 @@
       "restart": "Redémarrer R",
       "rerun": "Relancer",
       "freeze": "Geler les en-têtes de table",
-      "toc": "Afficher la table des matières"
+      "toc": "Afficher la table des matières",
+      "addToChat": "Ajouter au contexte de chat",
+      "addDatasetColumnsToChat": "Ajouter des colonnes de jeu de données au contexte de chat",
+      "addDataframeToChat": "Ajouter un dataframe au contexte de chat",
+      "addAllOutputToChat": "Ajouter toute la sortie au contexte de chat"
     },
-    
     "code": {
       "hide": "Masquer le code",
       "undo": "Annuler",
@@ -61,7 +64,10 @@
     "save": "Enregistrer",
     "saveAs": "Enregistrer sous",
     "clear": "Effacer ou fermer le fichier",
-    "toggle": "Basculer l'éditeur R"
+    "toggle": "Basculer l'éditeur R",
+    "add": "Nouveau code R",
+    "previous": "Trouver précédent",
+    "more": "Plus"
   },
   "dataGrid": {
     "add": "Créer un nouveau jeu de données",
@@ -71,7 +77,26 @@
     "findSettings": "Paramètres de recherche",
     "findSettingsTitle": "Paramètres de recherche",
     "findSettingsEmpty": "Aucun paramètre de recherche n'est disponible pour le moment.",
-    "findSettingsCloseBtn": "Fermer"
+    "findSettingsCloseBtn": "Fermer",
+    "find": "Trouver dans les données",
+    "findReplace": "Trouver et remplacer",
+    "findNext": "Correspondance suivante",
+    "findPrev": "Correspondance précédente",
+    "findClose": "Fermer",
+    "findColumnsScope": "Colonnes à rechercher",
+    "findColumnsAll": "Toutes les colonnes",
+    "findColumnsAllShort": "Tout",
+    "findToggleReplace": "Basculer Remplacer",
+    "replaceOne": "Remplacer",
+    "replaceAll": "Tout remplacer",
+    "findSettingsMaxMatchesLabel": "Nombre maximum de correspondances à trouver",
+    "findSettingsFindModeLabel": "Trouver",
+    "findSettingsFindModeWhole": "Correspondre à l'intégralité du contenu de la cellule (par défaut)",
+    "findSettingsFindModePartial": "Correspondre à une partie du contenu de la cellule",
+    "findSettingsFindModeHint": "Le remplacement suit ceci : la correspondance partielle remplace uniquement le texte correspondant ; la correspondance de cellule entière remplace l'intégralité de la cellule.",
+    "findSettingsMatchCase": "Respecter la casse",
+    "pasteWarning": "Vous ne pourrez pas annuler les données que vous êtes sur le point de coller en raison de la grande taille des données. Voulez-vous continuer ?",
+    "pasteWarningCheckbox": "Ne plus afficher cet avertissement."
   },
   "REditrOutputContext": {
     "execute": "Exécuter",
@@ -84,7 +109,8 @@
     "paste": "Coller",
     "comment": "Commenter",
     "uncomment": "Décommenter",
-    "selectAll": "Tout sélectionner"
+    "selectAll": "Tout sélectionner",
+    "previous": "Trouver précédent"
   },
   "CntxInsDrowAbv": "Insérer une ligne de données au-dessus",
   "CntxinsDrowBelow": "Insérer une ligne de données en dessous",
@@ -111,7 +137,7 @@
   "CntxMkTopRowHdrNoCleanup": "Utiliser la première ligne comme en-tête, ne pas supprimer les espaces",
   "CntxCopy": "Copier",
   "CntxPaste": "Coller",
-  "CntxDeleteCells" : "Effacer les cellules",
+  "CntxDeleteCells": "Effacer les cellules",
   "RenOutputTitle": "Changer le titre de l'onglet de sortie",
   "RenOutputOldname": "Titre actuel",
   "RenOutputNewname": "Nouveau titre",
@@ -126,7 +152,6 @@
   "overwritedataset": "Le jeu de données {{dataset_name}} est déjà ouvert dans la grille. Voulez-vous l'écraser ?",
   "duplicatecolumnTitle": "Nom de colonne dupliqué",
   "duplicatecolumnMessage": "Le nom de colonne {{changedvalue}} existe déjà dans le jeu de données {{dataset_name}}. Veuillez utiliser un nom de colonne différent.",
-
   "errorPrefix": "Erreur :",
   "nameKind_variable": "Variable",
   "nameKind_dataset": "Jeu de données",
