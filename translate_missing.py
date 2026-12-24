@@ -37,7 +37,7 @@ LANGUAGE_NAMES = {
     "ro": "Romanian",
     "tr": "Turkish",
     "zh_cn": "Simplified Chinese",
-    "zh_tw": "Traditional Chinese",
+    "zh_tw": "Traditional Chinese as used in Taiwan (use Taiwan vocabulary, not Mainland China terms)",
 }
 
 
