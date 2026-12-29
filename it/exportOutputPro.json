@@ -26,5 +26,7 @@
   "exportFileLockedMsg1": "Il seguente file è bloccato",
   "exportFileLockedMsg2": " (probabilmente aperto in un'altra applicazione)",
   "exportFileLockedMsg3": " Chiudi il file e riprova. O fornisci un nome diverso per il file esportato.",
-  "invalidOutputFilenameMsg":"Il nome del file di output non può contenere spazi né altri caratteri speciali. Inserisci un nome di file di output valido contenente solo caratteri alfanumerici."
+  "invalidOutputFilenameMsg": "Il nome del file di output non può contenere spazi né altri caratteri speciali. Inserisci un nome di file di output valido contenente solo caratteri alfanumerici.",
+  "exportFolderNotWritableMsg": "Impossibile scrivere nella cartella del documento di esportazione. Controlla di avere il permesso di scrivere in questa cartella (e che non sia in sola lettura), oppure scegli una cartella diversa.",
+  "exportFailedMsg": "Esportazione non riuscita. Controlla la cartella di esportazione e riprova."
 }

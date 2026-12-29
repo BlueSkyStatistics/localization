@@ -26,5 +26,7 @@
   "exportFileLockedMsg1": "Folgende Datei ist gesperrt",
   "exportFileLockedMsg2": " (möglicherweise in einer anderen Anwendung geöffnet)",
   "exportFileLockedMsg3": " Bitte schließen Sie die Datei und versuchen Sie es erneut. ODER geben Sie einen anderen Namen für die exportierte Datei an.",
-  "invalidOutputFilenameMsg":"Der Ausgabedateiname darf keine Leerzeichen oder andere Sonderzeichen enthalten. Bitte geben Sie einen gültigen Ausgabedateinamen mit nur alphanumerischen Zeichen ein."
+  "invalidOutputFilenameMsg": "Der Ausgabedateiname darf keine Leerzeichen oder andere Sonderzeichen enthalten. Bitte geben Sie einen gültigen Ausgabedateinamen mit nur alphanumerischen Zeichen ein.",
+  "exportFolderNotWritableMsg": "Kann nicht in den Exportdokumentenordner schreiben. Bitte überprüfen Sie, ob Sie die Berechtigung haben, in diesen Ordner zu schreiben (und dass er nicht schreibgeschützt ist), oder wählen Sie einen anderen Ordner.",
+  "exportFailedMsg": "Export fehlgeschlagen. Bitte überprüfen Sie den Exportordner und versuchen Sie es erneut."
 }
